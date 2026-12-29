@@ -1,0 +1,16 @@
+<!DOCTYPE connections>
+<qgsARCGISFEATURESERVERConnections version="1.0">
+    <!-- Regione Abruzzo - Catalogo ArcGIS REST (Geoportale Cartanet) -->
+    <!-- Fonte: http://catasto.regione.abruzzo.it:6080/arcgis/rest/services -->
+    <arcgisfeatureserver name="Regione Abruzzo - Cartella Agricoltura Uso Suolo" url="http://catasto.regione.abruzzo.it:6080/arcgis/rest/services/Agricoltura_Uso_Suolo" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="Regione Abruzzo - Cartella Basi Informative" url="http://catasto.regione.abruzzo.it:6080/arcgis/rest/services/Basi_Informative" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="Regione Abruzzo - Cartella Difesa Suolo Geologia Pedologia" url="http://catasto.regione.abruzzo.it:6080/arcgis/rest/services/Difesa_Suolo_Geologia_Pedologia" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="Regione Abruzzo - Cartella Geop Basi Informative" url="http://catasto.regione.abruzzo.it:6080/arcgis/rest/services/Geop_Basi_Informative" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="Regione Abruzzo - Cartella Piani di Volo" url="http://catasto.regione.abruzzo.it:6080/arcgis/rest/services/Piani_di_Volo" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="Regione Abruzzo - Cartella Piani Regolatori Comuni" url="http://catasto.regione.abruzzo.it:6080/arcgis/rest/services/Piani_Regolatori_Comuni" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="Regione Abruzzo - Cartella Pianificazione e Vincoli" url="http://catasto.regione.abruzzo.it:6080/arcgis/rest/services/Pianificazione_e_Vincoli" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="Regione Abruzzo - Cartella Protezione Civile" url="http://catasto.regione.abruzzo.it:6080/arcgis/rest/services/Protezione_Civile" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="Regione Abruzzo - Cartella Rete Geodetica" url="http://catasto.regione.abruzzo.it:6080/arcgis/rest/services/Rete_Geodetica" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="Regione Abruzzo - Cartella Sistema delle Conoscenze Condivise" url="http://catasto.regione.abruzzo.it:6080/arcgis/rest/services/Sistema_delle_Conoscenze_Condivise" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="Regione Abruzzo - Catalogo completo (ArcGIS REST)" url="http://catasto.regione.abruzzo.it:6080/arcgis/rest/services" username="" password="" authcfg=""/>
+</qgsARCGISFEATURESERVERConnections>

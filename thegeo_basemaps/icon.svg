@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#2E7D32"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bg)"/>
+  <!-- Stacked map layers -->
+  <polygon points="32,14 52,24 32,34 12,24" fill="#FFFFFF" fill-opacity="0.95"/>
+  <polyline points="12,33 32,43 52,33" fill="none" stroke="#FFCA28" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="12,42 32,52 52,42" fill="none" stroke="#81D4FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Small Italian tricolor accent bar -->
+  <rect x="23" y="22.5" width="6" height="3" rx="1" fill="#2E7D32"/>
+  <rect x="29" y="22.5" width="6" height="3" rx="0.5" fill="#ECEFF1"/>
+  <rect x="35" y="22.5" width="6" height="3" rx="1" fill="#C62828"/>
+</svg>

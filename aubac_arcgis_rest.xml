@@ -1,0 +1,21 @@
+<!DOCTYPE connections>
+<qgsARCGISFEATURESERVERConnections version="1.0">
+    <!-- Autorità di Bacino Distrettuale dell'Appennino Centrale (AUBAC) - Catalogo ArcGIS REST -->
+    <!-- Fonte: https://webgis.abdac.it/server/rest/services -->
+    <arcgisfeatureserver name="AUBAC - Cartella Hosted" url="https://webgis.abdac.it/server/rest/services/Hosted" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - Cartella PAI (Bacini e Tematismi)" url="https://webgis.abdac.it/server/rest/services/PAI" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - Cartella Sensori" url="https://webgis.abdac.it/server/rest/services/SENSORI" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - Catalogo completo (Appennino Centrale)" url="https://webgis.abdac.it/server/rest/services" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PAI Abruzzo-Sangro (05-11-2025)" url="https://webgis.abdac.it/server/rest/services/PAI_Abruzzo_Sangro_05_11_2025/MapServer" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PAI Distretto Frane" url="https://webgis.abdac.it/server/rest/services/PAI_Distretto_Frane/MapServer" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PAI Distrettuale Idraulico" url="https://webgis.abdac.it/server/rest/services/PAI_DISTRETTUALE_IDRAULICO_20260605/MapServer" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PAI Fiora (05-11-2025)" url="https://webgis.abdac.it/server/rest/services/PAI_Fiora_05_11_2025/MapServer" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PAI Lazio (05-11-2025)" url="https://webgis.abdac.it/server/rest/services/PAI_Lazio_05_11_2025/MapServer" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PAI Liri-Garigliano (05-11-2025)" url="https://webgis.abdac.it/server/rest/services/PAI_Liri_Garigliano_05_11_2025/MapServer" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PAI Marche (05-11-2025)" url="https://webgis.abdac.it/server/rest/services/PAI_Marche_05_11_2025/MapServer" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PAI Marecchia-Conca (05-11-2025)" url="https://webgis.abdac.it/server/rest/services/PAI_Marecchia_Conca_05_11_2025/MapServer" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PAI Ombrone (05-11-2025)" url="https://webgis.abdac.it/server/rest/services/PAI_Ombrone_05_11_2025/MapServer" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PAI Tevere (05-11-2025)" url="https://webgis.abdac.it/server/rest/services/PAI_Tevere_05_11_2025/MapServer" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PAI Tronto (05-11-2025)" url="https://webgis.abdac.it/server/rest/services/PAI_Tronto_05_11_2025/MapServer" username="" password="" authcfg=""/>
+    <arcgisfeatureserver name="AUBAC - PGRA (05-11-2025)" url="https://webgis.abdac.it/server/rest/services/PGRA_05_11_2025/MapServer" username="" password="" authcfg=""/>
+</qgsARCGISFEATURESERVERConnections>

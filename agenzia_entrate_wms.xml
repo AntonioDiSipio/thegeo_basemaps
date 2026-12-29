@@ -1,0 +1,6 @@
+<!DOCTYPE connections>
+<qgsWMSConnections version="1.0">
+    <!-- Agenzia delle Entrate - Servizi WMS -->
+    <!-- Cartografia Catastale Ufficiale Agenzia delle Entrate (Particelle, Fabbricati, Fogli) -->
+    <wms name="Agenzia delle Entrate - Cartografia Catastale Nazionale" url="https://wms.cartografia.agenziaentrate.gov.it/inspire/wms/ows01.php" dpiMode="7" ignoreAxisOrientation="0" ignoreGetFeatureInfoURI="0" ignoreGetMapURI="0" invertAxisOrientation="0" smoothPixmapTransform="0" username="" password=""/>
+</qgsWMSConnections>
