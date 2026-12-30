@@ -1,5 +1,5 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis autoRefreshMode="Disabled" autoRefreshTime="0" hasScaleBasedVisibilityFlag="1" labelsEnabled="1" layerType="Vector" maxScale="2500000" minScale="100000000" readOnly="0" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" version="4.2.2-Belém do Pará">
+<qgis autoRefreshMode="Disabled" autoRefreshTime="0" hasScaleBasedVisibilityFlag="1" labelsEnabled="1" layerType="Vector" maxScale="1500000" minScale="5000000" readOnly="0" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" version="4.4.0-Auckland">
   <flags>
     <Identifiable>1</Identifiable>
     <Removable>1</Removable>
@@ -449,7 +449,7 @@
       <Option name="QgsGeometryGapCheck" type="Map">
         <Option name="allowedGapsBuffer" type="double" value="0"/>
         <Option name="allowedGapsEnabled" type="bool" value="false"/>
-        <Option name="allowedGapsLayer" type="QString" value=""/>
+        <Option name="allowedGapsLayer" type="invalid"/>
       </Option>
     </checkConfiguration>
   </geometryOptions>

@@ -1,5 +1,5 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis autoRefreshMode="Disabled" autoRefreshTime="0" hasScaleBasedVisibilityFlag="1" labelsEnabled="1" layerType="Vector" maxScale="250000" minScale="2500000" readOnly="0" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" version="4.2.2-Belém do Pará">
+<qgis autoRefreshMode="Disabled" autoRefreshTime="0" hasScaleBasedVisibilityFlag="1" labelsEnabled="1" layerType="Vector" maxScale="250000" minScale="1500000" readOnly="0" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" version="4.4.0-Auckland">
   <flags>
     <Identifiable>1</Identifiable>
     <Removable>1</Removable>
@@ -428,9 +428,9 @@
     <Option type="Map">
       <Option name="dualview/previewExpressions" type="List">
         <Option type="QString" value="COALESCE( &quot;PRO_COM_T&quot;, '&lt;NULL>' )"/>
-        <Option type="QString" value=""/>
+        <Option type="invalid"/>
         <Option type="QString" value="COALESCE( &quot;PRO_COM_T&quot;, '&lt;NULL>' )"/>
-        <Option type="QString" value=""/>
+        <Option type="invalid"/>
         <Option type="QString" value="COALESCE( &quot;PRO_COM_T&quot;, '&lt;NULL>' )"/>
       </Option>
       <Option name="embeddedWidgets/count" type="int" value="0"/>
@@ -447,7 +447,7 @@
       <Option name="QgsGeometryGapCheck" type="Map">
         <Option name="allowedGapsBuffer" type="double" value="0"/>
         <Option name="allowedGapsEnabled" type="bool" value="false"/>
-        <Option name="allowedGapsLayer" type="QString" value=""/>
+        <Option name="allowedGapsLayer" type="invalid"/>
       </Option>
     </checkConfiguration>
   </geometryOptions>

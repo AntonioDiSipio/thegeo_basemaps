@@ -34,7 +34,7 @@ Installa il plugin **TheGeo Basemaps** direttamente in QGIS per importare o rimu
 
 <div align="center">
   <a href="https://raw.githubusercontent.com/AntonioDiSipio/thegeo_basemaps/main/thegeo_basemaps.zip">
-    <img src="https://img.shields.io/badge/Scarica%20Plugin%20QGIS-thegeo__basemaps.zip%20(v1.0.1)-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="Scarica Plugin QGIS"/>
+    <img src="https://img.shields.io/badge/Scarica%20Plugin%20QGIS-thegeo__basemaps.zip%20(v1.0.2)-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="Scarica Plugin QGIS"/>
   </a>
 </div>
 

@@ -1,5 +1,5 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis autoRefreshMode="Disabled" autoRefreshTime="0" hasScaleBasedVisibilityFlag="1" labelsEnabled="1" layerType="Vector" maxScale="0" minScale="250000" readOnly="0" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" version="4.2.2-Belém do Pará">
+<qgis autoRefreshMode="Disabled" autoRefreshTime="0" hasScaleBasedVisibilityFlag="1" labelsEnabled="1" layerType="Vector" maxScale="0" minScale="250000" readOnly="0" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" version="4.4.0-Auckland">
   <flags>
     <Identifiable>1</Identifiable>
     <Removable>1</Removable>
@@ -302,7 +302,7 @@
   </selection>
   <labeling type="simple">
     <settings calloutType="simple">
-      <text-style allowHtml="0" blendMode="0" capitalization="0" fieldName="COMUNE" fontFamily="Arial" fontItalic="0" fontKerning="1" fontLetterSpacing="0.1875" fontSize="300" fontSizeMapUnitScale="3x:0,0,0,0,0,0" fontSizeUnit="MapUnit" fontStrikeout="0" fontUnderline="0" fontWeight="400" fontWordSpacing="0" forcedBold="0" forcedItalic="0" isExpression="0" legendString="Aa" multilineHeight="1" multilineHeightUnit="Percentage" namedStyle="Bold" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" stretchFactor="100" tabStopDistance="80" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" tabStopDistanceUnit="Point" textColor="247,247,247,255,rgb:0.9686275,0.9686275,0.9686275,1" textOpacity="1" textOrientation="horizontal" useSubstitutions="0">
+      <text-style allowHtml="0" blendMode="0" capitalization="0" fieldName="COMUNE" fontFamily="Arial" fontItalic="0" fontKerning="1" fontLetterSpacing="0.1875" fontSize="300" fontSizeMapUnitScale="3x:0,0,0,0,0,0" fontSizeUnit="MapUnit" fontStrikeout="0" fontUnderline="0" fontWeight="700" fontWordSpacing="0" forcedBold="0" forcedItalic="0" isExpression="0" legendString="Aa" multilineHeight="1" multilineHeightUnit="Percentage" namedStyle="Bold" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" stretchFactor="100" tabStopDistance="80" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" tabStopDistanceUnit="Point" textColor="247,247,247,255,rgb:0.9686275,0.9686275,0.9686275,1" textOpacity="1" textOrientation="horizontal" useSubstitutions="0">
         <families/>
         <text-buffer bufferBlendMode="0" bufferColor="34,34,34,255,rgb:0.1333333,0.1333333,0.1333333,1" bufferDraw="1" bufferJoinStyle="128" bufferNoFill="1" bufferOpacity="0.80000000000000004" bufferSize="0.75" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSizeUnits="MM"/>
         <text-mask maskEnabled="0" maskJoinStyle="128" maskOpacity="1" maskSize="1.5" maskSize2="1.5" maskSizeMapUnitScale="3x:0,0,0,0,0,0" maskSizeUnits="MM" maskType="0" maskedSymbolLayers=""/>
@@ -428,12 +428,12 @@
     <Option type="Map">
       <Option name="dualview/previewExpressions" type="List">
         <Option type="QString" value="COALESCE( &quot;PRO_COM_T&quot;, '&lt;NULL>' )"/>
-        <Option type="QString" value=""/>
+        <Option type="invalid"/>
         <Option type="QString" value="COALESCE( &quot;PRO_COM_T&quot;, '&lt;NULL>' )"/>
-        <Option type="QString" value=""/>
+        <Option type="invalid"/>
         <Option type="QString" value="COALESCE( &quot;PRO_COM_T&quot;, '&lt;NULL>' )"/>
         <Option type="QString" value="COALESCE( &quot;PRO_COM_T&quot;, '&lt;NULL>' )"/>
-        <Option type="QString" value=""/>
+        <Option type="invalid"/>
         <Option type="QString" value="COALESCE( &quot;PRO_COM_T&quot;, '&lt;NULL>' )"/>
         <Option type="invalid"/>
       </Option>
@@ -451,7 +451,7 @@
       <Option name="QgsGeometryGapCheck" type="Map">
         <Option name="allowedGapsBuffer" type="double" value="0"/>
         <Option name="allowedGapsEnabled" type="bool" value="false"/>
-        <Option name="allowedGapsLayer" type="QString" value=""/>
+        <Option name="allowedGapsLayer" type="invalid"/>
       </Option>
     </checkConfiguration>
   </geometryOptions>

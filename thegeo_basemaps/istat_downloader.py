@@ -110,10 +110,10 @@ ISTAT_DATASETS: Tuple[IstatDataset, ...] = (
 )
 
 _LAYER_ORDER = (
-    ("com", 0, "Comuni"),
-    ("prov", 1, "Province / Città Metropolitane"),
-    ("reg", 2, "Regioni"),
-    ("ripgeo", 3, "Ripartizioni Geografiche"),
+    ("ripgeo", 0, "Ripartizioni Geografiche"),
+    ("reg", 1, "Regioni"),
+    ("prov", 2, "Province / Città Metropolitane"),
+    ("com", 3, "Comuni"),
 )
 
 
