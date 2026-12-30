@@ -248,11 +248,12 @@ _STYLE_BY_KIND: Dict[str, str] = {
     "com": "comuni_istat.qml",
     "prov": "provincie_istat.qml",
     "reg": "regioni_istat.qml",
+    "ripgeo": "ripartizioni_istat.qml",
 }
 
 
 def resolve_istat_style_path(layer_kind: Optional[str], plugin_dir: str) -> Optional[str]:
-    """Return the path to the bundled QML style for 'com', 'prov', or 'reg' if present."""
+    """Return the path to the bundled QML style for 'com', 'prov', 'reg', or 'ripgeo' if present."""
     fname = _STYLE_BY_KIND.get(layer_kind or "")
     if not fname:
         return None

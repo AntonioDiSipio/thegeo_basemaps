@@ -40,6 +40,7 @@ PLUGIN_DATA_FILES = (
     "data/styles/comuni_istat.qml",
     "data/styles/provincie_istat.qml",
     "data/styles/regioni_istat.qml",
+    "data/styles/ripartizioni_istat.qml",
 )
 
 
