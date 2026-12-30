@@ -51,6 +51,7 @@ from .istat_downloader import (
     get_istat_cache_dir,
     is_dataset_cached,
     load_istat_index,
+    resolve_istat_style_path,
     should_load_layer,
 )
 
